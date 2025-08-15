@@ -67,7 +67,8 @@ main{
 }
 
 .background-image{    
-   background-image: url(../assets/news-letter-bg.png);
+   background-image: url(assets/news-letter-bg.png);
+   /* background-image: url(../assets/news-letter-bg.png); */
   
     height: 573px;
     width: 1440px;
@@ -76,7 +77,7 @@ main{
 
 .bg-1{
 
-    background-image: url(../assets/deal-ana.png);
+    background-image: url(assets/deal-ana.png);
 
     height: 201px;
     width: 367px;
@@ -85,7 +86,7 @@ main{
 }
 
 .bg-2{
-    background-image: url(../assets/deal-bloom.png);
+    background-image: url(assets/deal-bloom.png);
 
     height: 201px;
     width: 367px;
@@ -94,7 +95,7 @@ main{
 }
 
 .bg-3{
-    background-image: url(../assets/deal-zabo.png);
+    background-image: url(assets/deal-zabo.png);
     background-repeat: no-repeat;
 
     /* height: 423px;
